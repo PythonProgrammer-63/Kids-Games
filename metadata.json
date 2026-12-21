@@ -1,0 +1,6 @@
+{
+  "name": "Kids Learning & Fun World",
+  "description": "Interactive ABC, Numbers 1-1000, Animals, Fruits, Colours, Shapes, Nursery Rhymes, Stories, Bedtime Lullabies, and Mini-Games for children aged 2-5.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
